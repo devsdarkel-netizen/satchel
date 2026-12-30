@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-look="dark"><head><meta charset="utf-8">
+<title>Satchel</title>
+<meta name="theme-color" content="#181e32">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="Your school notes, notebooks and revision tools, all in one place.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<link rel="stylesheet" href="satchel.css"></head><body>
+<div id="app">
+<div id="scrim"></div>
+<aside id="side" aria-label="Sidebar"><div class="brand"><h1>Satchel</h1><button class="ic" data-a="side" id="sb" aria-label="Show or hide the sidebar" title="Show or hide the sidebar"></button></div><nav id="nav" aria-label="Main"></nav><p id="foot" role="status"></p></aside>
+<div id="grip" role="separator" aria-orientation="vertical" aria-label="Resize sidebar" tabindex="0"></div>
+<main id="lib">
+<header><button class="btn" id="burger" data-a="burger" aria-controls="side" aria-expanded="false"></button><h2 id="ttl">Home</h2><button class="sbox" data-a="find" id="fb" aria-label="Search everything"></button><button class="btn pri" data-a="new" id="nw" aria-haspopup="menu"></button></header>
+<div id="note" role="status" hidden></div>
+<div id="bar2" hidden></div>
+<div id="list"></div>
+</main></div>
+<section id="ed" hidden aria-label="Note editor">
+<div id="top"></div><div class="tools" id="tl"></div><div class="tools" id="opt"></div><div id="fbar" hidden></div>
+<div id="scroll"></div><div id="zoom"></div></section>
+<dialog id="dlg"></dialog><dialog id="find" aria-label="Search"></dialog><div id="menu" popover role="menu"></div><div id="toast" popover="manual" role="status"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="satchel.js"></script></body></html>
